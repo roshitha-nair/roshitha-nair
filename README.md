@@ -44,6 +44,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| 🎧 **[AI-Powered Customer Support Analytics](https://github.com/roshitha-nair/ai-customer-support-analytics)** | Processed 8,469 support tickets into sentiment classification, BERTopic-based topic discovery, and a Gradient Boosting dissatisfaction-risk model, integrated via a DuckDB star schema into a 3-page Power BI dashboard | SQL · Python · NLP · DuckDB · Power BI |
 | 📉 **[SaaS/Subscription Churn Prediction & Analysis](https://github.com/roshitha-nair/saas-subscription-churn-prediction-analysis)** | Full-stack churn analysis on 7,043 telecom customers — SQL extraction, feature engineering, Logistic Regression risk scoring, and a two-page Power BI dashboard | SQL · Python · Scikit-learn · DuckDB · Power BI |
 | 📈 **[Marketing Campaign ROI Dashboard](https://github.com/roshitha-nair/marketing-campaign-roi-dashboard)** | Analyzed 200K+ campaign records across channels & segments; built a star-schema Power BI dashboard with KPI tracking, ROI trends, and A/B test framework | Python · Pandas · Power BI · DAX |
 | 🛒 **[E-Commerce Sales & Customer Churn Analysis](https://github.com/roshitha-nair/ecommerce-sales-customer-churn-analysis)** | SQL-driven analysis of sales patterns and churn behavior with an Excel executive dashboard | PostgreSQL · SQL · Excel |
