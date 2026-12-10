@@ -78,7 +78,7 @@ This background shapes how I approach analytics — statistically grounded and e
 
 ### 🌐 Connect with Me
 <p align="center">
-  <a href="mailto:roshithanair2003@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:roshithababuplus@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/roshitha-b-nair-468106225"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://roshitha-nair.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-24292E?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 </p>
